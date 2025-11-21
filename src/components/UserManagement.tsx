@@ -85,39 +85,7 @@ const UserManagement = () => {
   };
 
   return (
-    <div className="min-h-screen bg-background">
-      {/* Header */}
-      <header className="border-b border-border bg-card/50 backdrop-blur-sm">
-        <div className="flex items-center justify-between px-8 py-4">
-          <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary">
-              <Car className="h-6 w-6 text-primary-foreground" />
-            </div>
-            <span className="text-xl font-bold text-foreground">CAR CARE</span>
-          </div>
-
-          <div className="relative w-96">
-            <Search className="absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-muted-foreground" />
-            <Input
-              placeholder="Search"
-              className="pl-10 bg-secondary border-border"
-            />
-          </div>
-
-          <div className="flex items-center gap-4">
-            <Button variant="ghost" size="icon" className="relative">
-              <Bell className="h-5 w-5" />
-            </Button>
-            <Avatar>
-              <AvatarImage src="" />
-              <AvatarFallback className="bg-accent text-accent-foreground">AD</AvatarFallback>
-            </Avatar>
-          </div>
-        </div>
-      </header>
-
-      {/* Main Content */}
-      <main className="p-8">
+    <div className="min-h-screen bg-background p-8">
         <div className="mb-8 flex items-center justify-between">
           <h1 className="text-4xl font-bold text-foreground">User Management</h1>
           <Button className="gap-2 shadow-glow-primary">
@@ -253,7 +221,6 @@ const UserManagement = () => {
             </div>
           </div>
         </Card>
-      </main>
     </div>
   );
 };
