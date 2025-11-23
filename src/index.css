@@ -2,6 +2,238 @@
 @tailwind components;
 @tailwind utilities;
 
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(5deg); }
+}
+
+@keyframes float-delayed {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-30px); }
+}
+
+@keyframes float-delayed-2 {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-25px); }
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.8; }
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes bounce-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float-delayed 4s ease-in-out infinite;
+}
+
+.animate-float-delayed-2 {
+  animation: float-delayed-2 5s ease-in-out infinite;
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 3s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spin-slow 20s linear infinite;
+}
+
+.animate-bounce-slow {
+  animation: bounce-slow 3s ease-in-out infinite;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+@keyframes road-line {
+  0% { transform: translateX(-50%) translateZ(0) translateY(0); opacity: 0; }
+  50% { opacity: 0.4; }
+  100% { transform: translateX(-50%) translateZ(-1200px) translateY(320px); opacity: 0; }
+}
+
+@keyframes speed-line {
+  0% { transform: translateX(-100%); opacity: 0; }
+  50% { opacity: 1; }
+  100% { transform: translateX(100%); opacity: 0; }
+}
+
+@keyframes car-scroll {
+  0% { transform: translateX(-150px); }
+  100% { transform: translateX(calc(100vw + 150px)); }
+}
+
+@keyframes smoke {
+  0% { transform: translateY(0) scale(0.8); opacity: 0.6; }
+  100% { transform: translateY(-60px) scale(1.5); opacity: 0; }
+}
+
+@keyframes smoke-delayed {
+  0% { transform: translateY(0) scale(0.6); opacity: 0.4; }
+  100% { transform: translateY(-80px) scale(2); opacity: 0; }
+}
+
+@keyframes car-to-middle {
+  0% { transform: translateX(-150px); opacity: 1; }
+  35% { transform: translateX(calc(50vw - 64px)); opacity: 1; }
+  70% { transform: translateX(calc(50vw - 64px)); opacity: 1; }
+  72% { transform: translateX(calc(50vw - 64px)); opacity: 0; }
+  100% { transform: translateX(calc(50vw - 64px)); opacity: 0; }
+}
+
+@keyframes smoke-appear {
+  0%, 35% { opacity: 0; }
+  40% { opacity: 1; }
+  70% { opacity: 1; }
+  72%, 100% { opacity: 0; }
+}
+
+@keyframes fire-appear {
+  0%, 35% { opacity: 0; transform: scale(0); }
+  40% { opacity: 1; transform: scale(1); }
+  70% { opacity: 1; transform: scale(1); }
+  72%, 100% { opacity: 0; transform: scale(0); }
+}
+
+@keyframes mechanic-walk-run {
+  0%, 15% { transform: translateX(calc(100vw + 150px)); opacity: 1; }
+  70% { transform: translateX(calc(50vw + 100px)); opacity: 1; }
+  72% { transform: translateX(calc(50vw + 100px)); opacity: 0; }
+  100% { transform: translateX(calc(50vw + 100px)); opacity: 0; }
+}
+
+@keyframes logo-appear {
+  0%, 72% { opacity: 0; transform: scale(0); }
+  73% { opacity: 1; transform: scale(1.3); }
+  74% { transform: scale(1); }
+  95% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(0.8); }
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.5); }
+}
+
+@keyframes shooting-star {
+  0% { transform: translateX(0) translateY(0) rotate(-45deg); opacity: 1; }
+  70% { opacity: 1; }
+  100% { transform: translateX(-500px) translateY(500px) rotate(-45deg); opacity: 0; }
+}
+
+@keyframes falling-star-top {
+  0% { transform: translateY(-100px); opacity: 0; }
+  5% { opacity: 1; }
+  95% { opacity: 1; }
+  100% { transform: translateY(100vh); opacity: 0; }
+}
+
+@keyframes falling-star-right {
+  0% { transform: translateX(100px) rotate(90deg); opacity: 0; }
+  5% { opacity: 1; }
+  95% { opacity: 1; }
+  100% { transform: translateX(-100vw) rotate(90deg); opacity: 0; }
+}
+
+@keyframes falling-star-bottom {
+  0% { transform: translateY(100px) rotate(180deg); opacity: 0; }
+  5% { opacity: 1; }
+  95% { opacity: 1; }
+  100% { transform: translateY(-100vh) rotate(180deg); opacity: 0; }
+}
+
+@keyframes falling-star-left {
+  0% { transform: translateX(-100px) rotate(-90deg); opacity: 0; }
+  5% { opacity: 1; }
+  95% { opacity: 1; }
+  100% { transform: translateX(100vw) rotate(-90deg); opacity: 0; }
+}
+
+@keyframes gradient-x {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.animate-road-line {
+  animation: road-line 3s linear infinite;
+}
+
+.animate-speed-line {
+  animation: speed-line 2s ease-in-out infinite;
+}
+
+.animate-car-to-middle {
+  animation: car-to-middle 5s ease-in-out infinite;
+}
+
+.animate-smoke {
+  animation: smoke 2s ease-out infinite;
+}
+
+.animate-smoke-delayed {
+  animation: smoke-delayed 2.5s ease-out infinite;
+  animation-delay: 0.3s;
+}
+
+.animate-smoke-appear {
+  animation: smoke-appear 5s ease-in-out infinite;
+}
+
+.animate-fire-appear {
+  animation: fire-appear 5s ease-in-out infinite;
+}
+
+.animate-mechanic-walk-run {
+  animation: mechanic-walk-run 5s ease-in-out infinite;
+}
+
+.animate-logo-appear {
+  animation: logo-appear 5s ease-in-out infinite;
+}
+
+.animate-twinkle {
+  animation: twinkle 3s ease-in-out infinite;
+}
+
+.animate-shooting-star {
+  animation: shooting-star 3s linear infinite;
+}
+
+.animate-falling-star-top {
+  animation: falling-star-top 3s linear infinite;
+}
+
+.animate-falling-star-right {
+  animation: falling-star-right 3s linear infinite;
+}
+
+.animate-falling-star-bottom {
+  animation: falling-star-bottom 3s linear infinite;
+}
+
+.animate-falling-star-left {
+  animation: falling-star-left 3s linear infinite;
+}
+
+.animate-gradient-x {
+  background-size: 200% 200%;
+  animation: gradient-x 3s ease infinite;
+}
+
 /* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
 All colors MUST be HSL.
 */

@@ -9,6 +9,7 @@ import {
   Settings,
   LogOut,
   Car,
+  ClipboardList,
 } from "lucide-react";
 import {
   Sidebar,
@@ -23,6 +24,7 @@ import {
 
 const menuItems = [
   { title: "Dashboard", url: "/dashboard", icon: LayoutDashboard },
+  { title: "Requests", url: "/admin/requests", icon: ClipboardList },
   { title: "Users", url: "/users", icon: Users },
   { title: "Mechanics", url: "/mechanics", icon: Wrench },
   { title: "Tickets", url: "/tickets", icon: Ticket },
@@ -44,7 +46,7 @@ export function AppSidebar() {
           </div>
           {!collapsed && (
             <div>
-              <span className="text-lg font-bold text-foreground">CAR CARE</span>
+              <span className="text-lg font-bold text-foreground">AutoAid</span>
               <p className="text-xs text-muted-foreground">Admin Panel</p>
             </div>
           )}
